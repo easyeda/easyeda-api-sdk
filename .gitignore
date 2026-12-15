@@ -4,5 +4,6 @@
 /coverage/
 /dist/
 /node_modules/
+/tmp/
 /.eslintcache
 debug.log
